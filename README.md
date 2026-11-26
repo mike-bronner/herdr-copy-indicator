@@ -4,6 +4,11 @@ A mod for [Herdr.app](https://herdr.dev). When something is copied to the
 clipboard while Herdr is the active app, a small "✓ Copied" pill shows beside
 the mouse pointer for about 0.8 seconds.
 
+![Copy indicator](./preview.png)
+
+The preview shows a terminal selection with the pill beside the pointer. It is
+an illustration with made-up project names, not a screen capture.
+
 ## What it does
 
 - Shows the pill on any clipboard change while Herdr is the active, visible
